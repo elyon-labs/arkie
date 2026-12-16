@@ -37,7 +37,7 @@ dev_dependencies:
   dart_mappable_builder: ^4.2.3
   flutter_test:
     sdk: flutter
-  hive_ce_generator: ^1.9.3
+  hive_ce_generator: ^1.12.2
 
 flutter:
   assets:
