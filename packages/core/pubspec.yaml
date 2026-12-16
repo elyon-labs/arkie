@@ -21,7 +21,7 @@ dependencies:
   flutter:
     sdk: flutter
   fuzzywuzzy: ^1.2.0
-  get_it: ^9.0.5
+  get_it: ^9.3.0
   hive_ce: ^2.15.1
   hive_ce_flutter: ^2.3.3
   http: ^1.6.0
