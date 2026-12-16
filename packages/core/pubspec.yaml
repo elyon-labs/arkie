@@ -23,7 +23,7 @@ dependencies:
   fuzzywuzzy: ^1.2.0
   get_it: ^9.0.5
   hive_ce: ^2.15.1
-  hive_ce_flutter: ^2.3.3
+  hive_ce_flutter: ^2.6.2
   http: ^1.6.0
   oxidized: ^6.2.0
   package_info_plus: ^9.0.0
